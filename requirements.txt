@@ -1,0 +1,9 @@
+ultralytics==8.0.118        # YOLOv8 package (may be newer — works offline once installed)
+opencv-python==4.7.0.72
+pymongo==4.4.0
+paddleocr==2.5.1
+paddlepaddle==2.5.2         # if you have GPU, replace with the proper cuda build
+numpy==1.24.3
+imutils==0.5.4
+tqdm==4.65.0
+python-dotenv==1.0.0
