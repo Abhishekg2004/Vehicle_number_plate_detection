@@ -5,7 +5,7 @@ import easyocr
 reader = easyocr.Reader(['en'])
 
 # Path to your test image
-image_path = 'C:/Users/abhir/yolov8/examples_images_videos/6.jpg'  # 👈 replace with your image filename
+image_path = 'C:/Users/abhir/yolov8/examples_images_videos/1.png'  # 👈 replace with your image filename
 
 # Read image
 image = cv2.imread(image_path)
